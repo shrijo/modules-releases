@@ -1,7 +1,7 @@
 # Modules
 
 A quiet browser for Mac, Windows, iPhone, iPad and Android, with its own
-small apps (weather, mail, notes, calendar, clock and more) in a dock.
+small apps (weather, notes, calendar, clock and more) in a dock.
 More on the website: [modules-khaki.vercel.app](https://modules-khaki.vercel.app).
 
 This repository holds only the finished apps. Download them from
